@@ -69,7 +69,7 @@ def route_action_message(user_message: str) -> Dict[str, Any]:
         action_confidence = 0.0
         action_details = "No JSON found or invalid LLM output."
 
-    # Confidence / ambiguity handling2
+    # Confidence / ambiguity handling
     if (not action_type) or (action_confidence < 0.6) or (action_type == "unknown"):
         action_type = "unknown"
         action_details = "Action type ambiguous or unavailable. Please clarify."
